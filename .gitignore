@@ -1,0 +1,61 @@
+# Java
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+
+# Build directories
+target/
+build/
+dist/
+
+# Maven specific
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+buildNumber.properties
+.mvn/release.properties
+
+# Generated sources
+generated-sources/
+generated-test-sources/
+
+# IDEs and editors
+.idea/
+*.iml
+*.iws
+out/
+.classpath
+.project
+.settings/
+nbproject/private/
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
+*.tmp
+*.bak
+
+# Others
+hs_err_pid*
